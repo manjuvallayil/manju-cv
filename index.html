@@ -464,7 +464,7 @@
 <div class="hero">
   <div class="hero-photo"><img src="profile_photo.jpg" alt="Manju Vallayil"></div>
   <div class="hero-name">Manju Vallayil, PhD</div>
-  <div class="hero-tagline">AI Researcher &nbsp;·&nbsp; AI Product Development &nbsp;·&nbsp; Business Analysis</div>
+  <div class="hero-tagline">AI Researcher &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Explainable AI</div>
   <div class="hero-contacts">
     <a href="mailto:manjuvallayil@gmail.com" class="hero-btn">
       <svg viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
@@ -511,6 +511,7 @@
     <div class="summary-text">
       <p>AI Researcher with a PhD in Computer Science, working at the intersection of Explainable AI, natural language processing, and human-centred research design. Comfortable at every stage of the delivery lifecycle, from research-led prototyping through to production software: built AI-enabled systems for evidence retrieval, fact verification, and bilingual language learning, and shipped production-grade web platforms end to end with custom calculation engines and LLM-integrated features, alongside qualitative and survey-based research evaluating how communities engage with AI tools in education, health, and culturally responsive contexts.</p>
       <p>Doctoral research developed an explainable, context-aware retrieval framework for automated fact verification, combining NLP, thematic modelling, and interpretable machine learning. Experienced translating technical AI research into accessible findings for academic, government, and community stakeholders, with particular depth in AI applications supporting te reo Māori and Indigenous-led research.</p>
+      <p>A consistent thread across this work is making model outputs interpretable and trustworthy for the domain experts who rely on them. Recent projects apply machine learning and statistical analysis to scientific data, including an independent reproduction of a published cattle genomics study (<em>Nature Genetics</em>, 2021) built as an interactive web application, and an explainable deep-learning classifier for chest X-rays. I enjoy learning a new scientific domain by working directly with its data and checking results against the published record.</p>
     </div>
   </section>
 
@@ -638,6 +639,14 @@
     <div class="work-grid">
 
       <div class="work-card featured">
+        <span class="work-brand">Genomics · Data Science</span>
+        <div class="work-title">Recessive Variant Explorer</div>
+        <div class="work-desc">Independent reproduction of a 2021 <em>Nature Genetics</em> study of hidden recessive mutations in dairy cattle, built from the authors' public Dryad data. About 16 million sequence variants and 80,000 animals were processed locally in Python; the paper's key effect sizes were re-estimated, mismatches reported openly, and the results presented as an interactive scrollytelling site with a power calculator and a mating-risk simulator. The deployed site is a static Next.js app that publishes aggregated statistics only, with no animal-level data. Independent learning project.</div>
+        <div class="work-tags"><span>Genomics</span><span>GWAS</span><span>Python</span><span>Next.js</span><span>TypeScript</span></div>
+        <div class="work-links"><a href="https://recessive-variant-explorer.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a><a href="https://github.com/manjuvallayil/recessive-variant-explorer" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      </div>
+
+      <div class="work-card featured">
         <span class="work-brand">Kerala Vedic Astrology</span>
         <div class="work-title">AstroVallayil</div>
         <div class="work-desc">Production web application built end to end: architecture, build, deployment, and operation. Next.js 14 (App Router, TypeScript) with a custom rules engine: an established scientific library handles only the underlying astronomy, while the rule layer itself is written from scratch as separated modules traceable to authoritative sources. The AI layer works with either Gemini or OpenAI, selected at runtime by configuration, grounding responses in the user's own computed data via context tables injected into the prompt, with no vendor lock-in and no third-party API spend. Deployed and operated on AWS (Ubuntu 22.04) with nginx, PM2 process supervision, and TLS, plus a one-command deploy pipeline and documented deployment and recovery procedures.</div>
@@ -682,7 +691,7 @@
         <div class="work-title">ClimaFaçade</div>
         <div class="work-desc">Interactive simulation of a smart adaptive building facade: a physics model for solar, glare, PMV, and HVAC paired with a TensorFlow.js surrogate ML model and performance dashboards for climate-responsive design exploration.</div>
         <div class="work-tags"><span>Next.js</span><span>TensorFlow.js</span><span>Simulation</span></div>
-        <div class="work-links"><a href="https://climafacade.vallayil.com/" target="_blank" rel="noopener noreferrer">Vercel demo</a><a href="https://github.com/manjuvallayil/climafacade" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <div class="work-links"><a href="https://climafacade.vallayil.com/" target="_blank" rel="noopener noreferrer">Live demo</a><a href="https://github.com/manjuvallayil/climafacade" target="_blank" rel="noopener noreferrer">GitHub</a></div>
       </div>
 
       <div class="work-card">
@@ -845,19 +854,32 @@
     <div class="section-title">Skills</div>
     <div class="tag-cloud">
       <span class="cvtag">Explainable AI (XAI)</span>
+      <span class="cvtag">Machine Learning &amp; Deep Learning</span>
       <span class="cvtag">Natural Language Processing</span>
       <span class="cvtag">Retrieval-Augmented Generation</span>
       <span class="cvtag">Automated Fact Verification</span>
       <span class="cvtag">Speech &amp; Language Technology</span>
       <span class="cvtag">AI for Indigenous Languages</span>
+      <span class="cvtag">Scientific Data Analysis</span>
       <span class="cvtag">Evidence Synthesis</span>
       <span class="cvtag">Qualitative &amp; Survey Research</span>
       <span class="cvtag">Critical Thinking</span>
       <span class="cvtag">Technical Writing</span>
       <span class="cvtag">Stakeholder Communication</span>
       <span class="cvtag">Research Ethics &amp; Compliance</span>
-      <span class="cvtag">Python</span>
       <span class="cvtag">LaTeX</span>
+    </div>
+
+    <div class="sub-label" style="margin-top:28px;">Tools &amp; Frameworks</div>
+    <div class="tag-cloud">
+      <span class="cvtag">Python</span>
+      <span class="cvtag">PyTorch</span>
+      <span class="cvtag">TensorFlow / TensorFlow.js</span>
+      <span class="cvtag">scikit-learn</span>
+      <span class="cvtag">MONAI</span>
+      <span class="cvtag">pandas</span>
+      <span class="cvtag">Hugging Face Transformers</span>
+      <span class="cvtag">Next.js &amp; TypeScript</span>
     </div>
 
     <div class="sub-label" style="margin-top:28px;">Selected Methods</div>
@@ -866,6 +888,9 @@
       <span class="cvtag">Thematic Clustering &amp; Embeddings</span>
       <span class="cvtag">NLP Pipeline Development</span>
       <span class="cvtag">Interpretable ML Modelling</span>
+      <span class="cvtag">Transfer Learning &amp; Grad-CAM Explanations</span>
+      <span class="cvtag">Genomic Data Analysis (GWAS)</span>
+      <span class="cvtag">Reproducible Research</span>
       <span class="cvtag">Literature Review &amp; Evidence Synthesis</span>
       <span class="cvtag">Survey &amp; Questionnaire Analysis</span>
     </div>
